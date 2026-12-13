@@ -26,7 +26,10 @@ I would **retain and enhance DocsFab** rather than replace it. My recommendation
 
 Nearly five years working on AMD ROCm documentation, followed by my work on inference software and SDK documentation at d-Matrix, taught me that accuracy depends on the relationship between documentation, implementation, and product version. Fluent content is not necessarily correct, and a successful documentation build is not necessarily evidence of factual accuracy.
 
-My review of the [DocsFab repository documentation](https://github.com/NVIDIA-AI-Blueprints/docsfab/tree/main/docs) suggests a strong foundation. DocsFab is an alpha project; I would confirm public observations against the team's internal capabilities.
+My review of the [DocsFab repository documentation](https://github.com/NVIDIA-AI-Blueprints/docsfab/tree/main/docs) suggests a strong foundation. 
+
+>[!NOTE]
+>DocsFab is an alpha project. I would confirm public observations against the team's internal capabilities.
 
 | What I would retain | What I would investigate or improve |
 |---|---|
