@@ -4,7 +4,7 @@
   _Roopa Malavally | 
   December 2026 | Prepared for NVIDIA's Content Engineering team_
 
-## 1. My perspective and recommendation
+## 1. My perspective
 
 My approach to DocsFab draws on a progression in my professional work: from building knowledge systems at Pervasive Software and Yodlee, to developing and scaling documentation for AMD ROCm, exploring AI-assisted content at ServiceNow, documenting inference software at d-Matrix, and experimenting with agentic documentation through my independent [Van Gogh Documentation Framework](https://github.com/Rmalavally/Agentic-Documentation-Framework).
 
@@ -18,6 +18,8 @@ Each experience informs a different part of my recommendation.
 | d-Matrix: inference SDKs, docs-as-code, and information architecture for AI | Source-grounded evaluation and human and machine reader success |
 | Van Gogh: experimental multi-agent documentation framework | Evaluator reliability, review specialization, governance, and workflow economics |
 
+
+## My Recommendation
 I would **retain and enhance DocsFab** rather than replace it. My recommendation is to evaluate three things together: the documentation, the evaluator, and the economics of producing approved documentation. The objective is to deliver trustworthy content faster, with fewer tokens and less avoidable human review effort, without sacrificing accuracy.
 
 ## 2. Evaluating technical documentation at scale — AMD and d-Matrix
