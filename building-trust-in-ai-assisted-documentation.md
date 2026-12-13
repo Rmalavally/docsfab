@@ -1,8 +1,10 @@
 # Building Trust in AI-Assisted Documentation
   Evaluation metrics, evaluator reliability, and token efficiency for DocsFab
 
-  _Roopa Malavally | 
-  December 2026 | Prepared for NVIDIA's Content Engineering team_
+_Roopa Malavally | 
+December 2026 | Prepared for NVIDIA's Content Engineering team_
+
+_The recommendations are based on a focused review of selected DocsFab documentation, rather than an exhaustive assessment of the repository or its implementation. They represent opportunities I would investigate and validate with the team upon joining._
 
 ## 1. My perspective
 
@@ -189,8 +191,8 @@ This is a high-level recommendation based on public DocsFab documentation and my
 - Roopa Malavally, *IA for AI: The New Reader That Doesn't Use the Nav Bar*, July 2026
 
 > [!NOTE]
-> I developed this proposal iteratively using ChatGPT and Claude for research,
-> drafting, and cross-model critique, informed by my professional experience
+> I developed this proposal iteratively using ChatGPT and Claude for research 
+> and drafting informed by my professional experience
 > and NVIDIA's published DocsFab documentation.
 >
 > I defined the objectives, directed the research, evaluated competing
