@@ -19,7 +19,7 @@ Each experience informs a different part of my recommendation.
 | Van Gogh: experimental multi-agent documentation framework | Evaluator reliability, review specialization, governance, and workflow economics |
 
 
-## My Recommendation
+## My recommendation
 I would **retain and enhance DocsFab** rather than replace it. My recommendation is to evaluate three things together: the documentation, the evaluator, and the economics of producing approved documentation. The objective is to deliver trustworthy content faster, with fewer tokens and less avoidable human review effort, without sacrificing accuracy.
 
 ## 2. Evaluating technical documentation at scale — AMD and d-Matrix
